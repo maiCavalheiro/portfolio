@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acervo · Asset inventory app · Maira Cavalheiro</title>
+  <link rel="alternate" hreflang="pt" href="https://maicavalheiro.github.io/portfolio/cases/acervo.html">
+  <link rel="alternate" hreflang="en" href="https://maicavalheiro.github.io/portfolio/en/cases/acervo.html">
+  <link rel="alternate" hreflang="es" href="https://maicavalheiro.github.io/portfolio/es/cases/acervo.html">
+  <link rel="alternate" hreflang="x-default" href="https://maicavalheiro.github.io/portfolio/cases/acervo.html">
+  <meta name="description" content="UX/UI case study: Acervo, an app that takes the university&#x27;s asset inventory from paper to phone, tablet and desktop.">
+  <meta property="og:title" content="Inventory Digitization App · Maira Cavalheiro">
+  <meta property="og:description" content="UX/UI case study: Acervo, an app that takes the university&#x27;s asset inventory from paper to phone, tablet and desktop.">
+  <meta property="og:type" content="website">
+  <!-- TODO: adicionar og:image (1200x630) em assets/img/og.png -->
+  <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <script>try{var t=localStorage.getItem("theme");document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Changa+One:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,300..500,0..1,0&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/skin.css">
+</head>
+<body class="case-acervo">
+  <a class="skip-link" href="#conteudo">Skip to content</a>
+  <header class="dock">
+    <a href="../" class="me" aria-label="Maira Cavalheiro, home">M</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="../#hoje"><span class="ms" aria-hidden="true">today</span> Today <span class="kbd" aria-hidden="true">1</span></a></li>
+        <li><a href="../#projetos" class="is-active" aria-current="page"><span class="ms" aria-hidden="true">folder_open</span> Projects <span class="kbd" aria-hidden="true">2</span></a></li>
+        <li><a href="../#sobre"><span class="ms" aria-hidden="true">person</span> About <span class="kbd" aria-hidden="true">3</span></a></li>
+        <li><a href="../#links"><span class="ms" aria-hidden="true">link</span> Links <span class="kbd" aria-hidden="true">4</span></a></li>
+        <li><a href="../#contato"><span class="ms" aria-hidden="true">mail</span> Contact <span class="kbd" aria-hidden="true">5</span></a></li>
+      </ul>
+    </nav>
+    <details class="lang"><summary aria-label="Language"><span class="ms" aria-hidden="true">language</span><span class="code">EN</span></summary><ul><li><a href="../../cases/acervo.html" hreflang="pt" lang="pt"><b>PT</b> Português</a></li><li><a href="../../en/cases/acervo.html" hreflang="en" lang="en" aria-current="true"><b>EN</b> English</a></li><li><a href="../../es/cases/acervo.html" hreflang="es" lang="es"><b>ES</b> Español</a></li></ul></details>
+    <button class="theme" type="button" aria-label="Toggle light and dark theme" title="Toggle theme"><span class="ms ms-moon" aria-hidden="true">dark_mode</span><span class="ms ms-sun" aria-hidden="true">light_mode</span></button>
+  </header>
+  <div class="app">
+
+    <main class="main" id="conteudo">
+      <div class="page">
+
+    <a href="../#projetos" class="back"><span class="ms" aria-hidden="true">arrow_back</span> Back to projects</a>
+    <section class="case-hero case-hero--clean">
+      <span class="label">Case study · UX/UI</span>
+      <h1>Acervo<span class="dot">.</span></h1>
+      <p class="lead">An app that takes the university's asset inventory from paper to phone, tablet and computer.</p>
+      <dl class="case-meta">
+        <div><dt>My role</dt><dd>Research, UX and UI</dd></div>
+        <div><dt>Platforms</dt><dd>Mobile, tablet and desktop</dd></div>
+        <div><dt>Context</dt><dd>Course project · EBAC</dd></div>
+        <div><dt>Tool</dt><dd>Figma</dd></div>
+      </dl>
+    </section>
+
+    <div class="case-cover">
+      <img src="../../assets/img/acervo/capa.webp" alt="Login screen of the Acervo app, Inventory Control System, on a phone" width="1600" height="1031" fetchpriority="high">
+    </div>
+
+    <div class="case-layout">
+      <aside class="case-index" aria-label="Case index">
+        <span class="label">On this page</span>
+        <ol>
+          <li><a href="#contexto">Context</a></li>
+          <li><a href="#pesquisa">Research</a></li>
+          <li><a href="#decisoes">Decisions</a></li>
+          <li><a href="#fluxo">Flow</a></li>
+          <li><a href="#teste">Test</a></li>
+          <li><a href="#telas">Screens</a></li>
+          <li><a href="#acessibilidade">Accessibility</a></li>
+          <li><a href="#prototipos">Prototype</a></li>
+        </ol>
+      </aside>
+
+      <article class="case-article">
+
+        <section class="case-section" id="contexto">
+          <span class="label">Context</span>
+          <h2>Inventory was still done with paper, pen and spreadsheets</h2>
+          <p>Every year, a committee of staff checks room by room where each university asset is: laptops, phones, furniture and items lent to students. A lot moves around during the year, and the work takes several people to check, write down codes, record each item's condition and list what's missing.</p>
+          <p class="goal"><span class="tag">Goal</span> Make the asset survey faster, more organized and less laborious.</p>
+          <ul class="pains">
+            <li><span class="badge">01</span><strong>Items hard to find</strong><span>From the description alone, without a photo, people outside IT get lost.</span></li>
+            <li><span class="badge">02</span><strong>Manual checking</strong><span>Checking with a pen on a printed list, prone to errors and lost data.</span></li>
+            <li><span class="badge">03</span><strong>Assets that change rooms</strong><span>No record of who took what where.</span></li>
+            <li><span class="badge">04</span><strong>Report put together by hand</strong><span>Putting all the lists together at the end is the most tiring part.</span></li>
+          </ul>
+        </section>
+
+        <section class="case-section" id="pesquisa">
+          <span class="label">Research</span>
+          <h2>I listened to the people who do the inventory before designing</h2>
+          <p>Desk research on UFMS manuals, a benchmark of 4 public asset apps, an in-depth interview with a committee member and an online survey with 6 responses.</p>
+          <div class="stats">
+            <div class="stat"><strong>5 of 6</strong><span>had already served on the inventory committee</span></div>
+            <div class="stat"><strong>Spreadsheet</strong><span>was the main tool used</span></div>
+            <div class="stat"><strong>Checking</strong><span>assets was the hardest step, in both the survey and the interview</span></div>
+            <div class="stat"><strong>2019</strong><span>last update of the UFMS app, Android only</span></div>
+          </div>
+          <p class="muted small">Most requested features: code scanning, quick registration, photo and notes per item, and an automatic report.</p>
+
+          <figure class="shot wide-shot">
+            <img src="../../assets/img/acervo/jornada.webp" alt="User journey map in four stages: committee invitation, meeting, carrying out the inventory and report, with what the person does, thinks and feels" width="1600" height="675" loading="lazy" decoding="async">
+            <figcaption>User journey: the lowest point is checking, when you can't identify the item from the description alone.</figcaption>
+          </figure>
+
+          <div class="tabs">
+            <div class="tablist" role="tablist" aria-label="Personas">
+              <button role="tab" id="tab-marcelo" aria-controls="panel-marcelo" aria-selected="true">Marcelo, 36</button>
+              <button role="tab" id="tab-ana" aria-controls="panel-ana" aria-selected="false" tabindex="-1">Ana Paula, 29</button>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="panel-marcelo" aria-labelledby="tab-marcelo">
+              <blockquote>“I want a way to simplify the inventory process.”</blockquote>
+              <p class="muted">Administrative technician and committee leader. Uses a printed list to check items and wants asset photos and lists by room.</p>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="panel-ana" aria-labelledby="tab-ana" hidden>
+              <blockquote>“I want to help my coworkers, but I also have other work to get done.”</blockquote>
+              <p class="muted">Administrative assistant who has never been on the committee. Needs to identify assets she doesn't know, with clear instructions.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-section" id="decisoes">
+          <span class="label">From research to decision</span>
+          <h2>What I found and what I decided</h2>
+          <div class="decisions">
+            <div class="decision"><div><span class="label">I found</span><p>Items are hard to identify from the description alone.</p></div><div><span class="label">I decided</span><p><strong>Photo and asset code</strong> highlighted on every item.</p></div></div>
+            <div class="decision"><div><span class="label">I found</span><p>Manual checking is slow and leads to errors.</p></div><div><span class="label">I decided</span><p><strong>Barcode scanning</strong> with the camera, with manual entry if the camera fails.</p></div></div>
+            <div class="decision"><div><span class="label">I found</span><p>A single long list confuses the team.</p></div><div><span class="label">I decided</span><p><strong>Items organized by room</strong>, with each one's progress.</p></div></div>
+            <div class="decision"><div><span class="label">I found</span><p>Putting together the final report is the most tiring step.</p></div><div><span class="label">I decided</span><p><strong>Report generated at the end</strong>, to download or send by email.</p></div></div>
+          </div>
+          <div class="split even split-media">
+            <figure class="shot"><img src="../../assets/img/acervo/grid.webp" alt="Prioritization grid by impact and feasibility; in the home run quadrant are the app with assets registered with photos and adding asset photos to the lists" width="1200" height="1055" loading="lazy" decoding="async"><figcaption>Prioritization grid: asset photos and an app with registered assets landed in the “home run”.</figcaption></figure>
+            <div class="needs">
+              <span class="label">Needs statement</span>
+              <p>Marcelo, an administrative technician at UFMS, needs a way to <strong>simplify the inventory process</strong> so that the asset survey is less laborious.</p>
+              <p>Ana Paula, an administrative assistant, needs a way to <strong>identify assets more clearly</strong> to find the listed items more easily.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-section" id="fluxo">
+          <span class="label">Flow</span>
+          <h2>From login to report in 6 steps</h2>
+          <ol class="flow-line">
+            <li><span class="badge">1</span><strong>Sign in</strong><span>Login and initial inventory details</span></li>
+            <li><span class="badge">2</span><strong>Pick the room</strong><span>Room list with progress</span></li>
+            <li><span class="badge">3</span><strong>Find the item</strong><span>List with photo and asset code</span></li>
+            <li><span class="badge">4</span><strong>Scan</strong><span>Camera or code typed by hand</span></li>
+            <li><span class="badge">5</span><strong>Finish</strong><span>Room and inventory completed</span></li>
+            <li><span class="badge">6</span><strong>Report</strong><span>Download or send by email</span></li>
+          </ol>
+          <div class="stage"><img class="screen" src="../../assets/img/acervo/m-salas.webp" alt="Room list with each room&#x27;s progress bar" width="480" height="1041" loading="lazy" decoding="async"><img class="screen" src="../../assets/img/acervo/m-itens.webp" alt="Room item list with photo, asset code and checkbox" width="480" height="1041" loading="lazy" decoding="async"><img class="screen" src="../../assets/img/acervo/m-scan.webp" alt="Barcode scanning screen using the camera" width="480" height="1041" loading="lazy" decoding="async"><img class="screen" src="../../assets/img/acervo/m-manual.webp" alt="Numeric keypad to type the asset code manually" width="480" height="1041" loading="lazy" decoding="async"></div>
+          <details class="more">
+            <summary><span class="ms" aria-hidden="true">account_tree</span> See the full flow diagram</summary>
+            <img src="../../assets/img/acervo/fluxo.webp" alt="Inventory flow diagram, from login to generating and sending the report, with paths for item not found and camera not allowed" width="900" height="2536" loading="lazy" decoding="async">
+          </details>
+        </section>
+
+        <section class="case-section" id="teste">
+          <span class="label">Usability testing · prototype</span>
+          <h2>3 committee members, 5 tasks, 15 of 15 completed</h2>
+          <p>Moderated test on Sep 9, 2025 with the people who actually do the inventory: Jorge, IT technician; Oscar, committee chair; and Vagner, administrative technician.</p>
+          <div class="stats">
+            <div class="stat"><strong>15 of 15</strong><span>tasks completed</span></div>
+            <div class="stat"><strong>3 of 5</strong><span>tasks with no errors</span></div>
+            <div class="stat"><strong>5</strong><span>errors, all recovered, only 1 with help</span></div>
+            <div class="stat"><strong>2 tasks</strong><span>held all the errors</span></div>
+          </div>
+          <p class="note"><strong>What got stuck:</strong> the list checkbox and the “found” button did the same thing. All three checked the box first and found having both redundant.</p>
+          <h3 class="h3">From wireframe to final</h3>
+          <div class="ba">
+            <figure><div class="ba-pair"><img class="screen" src="../../assets/img/acervo/wf-itens.webp" alt="Gray wireframe of the item list, all with the same name and no photo" width="480" height="1041" loading="lazy" decoding="async"><img class="screen" src="../../assets/img/acervo/m-itens.webp" alt="Final list with a photo of each asset, highlighted asset code and checkbox" width="480" height="1041" loading="lazy" decoding="async"></div><figcaption><span class="tag">List</span> Asset code highlighted and checking straight in the checkbox, suggestions from Oscar and Vagner.</figcaption></figure>
+            <figure><div class="ba-pair"><img class="screen" src="../../assets/img/acervo/wf-inicio.webp" alt="Home screen wireframe with a Start inventory button and four shortcuts" width="480" height="1041" loading="lazy" decoding="async"><img class="screen" src="../../assets/img/acervo/m-inicio.webp" alt="Final home screen with greeting, Start inventory button and shortcuts" width="480" height="1041" loading="lazy" decoding="async"></div><figcaption><span class="tag">Home</span> Jorge liked having other options besides starting the inventory. The structure stayed.</figcaption></figure>
+          </div>
+          <ul class="checks">
+            <li>Mark as found straight from the list</li>
+            <li>Lists split by room</li>
+            <li>Asset number in the quick view</li>
+            <li>Register a new item during the inventory</li>
+          </ul>
+        </section>
+
+        <section class="case-section" id="telas">
+          <span class="label">Final product</span>
+          <h2>Clear feedback at every step</h2>
+          <p>Every action gets a visual response: item found, item not found, room completed and report generated.</p>
+          <div class="stage"><img class="screen" src="../../assets/img/acervo/a-encontrado.gif" alt="Animation: item found, with the confirmation icon and the asset photo" width="786" height="1704" loading="lazy" decoding="async"><img class="screen" src="../../assets/img/acervo/a-nao-encontrado.gif" alt="Animation: item not found, with options to try again or register a new item" width="786" height="1704" loading="lazy" decoding="async"><img class="screen" src="../../assets/img/acervo/a-sala.gif" alt="Animation: room completed with confetti" width="394" height="852" loading="lazy" decoding="async"><img class="screen" src="../../assets/img/acervo/a-exportar.gif" alt="Animation: report generated successfully" width="394" height="852" loading="lazy" decoding="async"></div>
+          <ol class="mini-steps"><li>Found it: confirms the item with the photo alongside</li><li>Didn't find it: tries again or registers a new item</li><li>Done: chooses to download or send the report</li></ol>
+
+          <h3 class="h3">On tablet and computer too</h3>
+          <p>Version 0.3 brought the screens to tablet and desktop, with a summary in numbers, progress per room and a report preview.</p>
+          <figure class="shot"><img src="../../assets/img/acervo/a-d-sala.gif" alt="Desktop animation: room completed, with the item list and the check indicators" width="1440" height="1024" loading="lazy" decoding="async"><figcaption>Desktop: room list with indicators and the room completed confirmation.</figcaption></figure>
+          <div class="split even">
+            <figure class="shot"><img src="../../assets/img/acervo/d-salas.webp" alt="Desktop room list with total, finished, in progress and not started, and a progress table" width="1600" height="1138" loading="lazy" decoding="async"><figcaption>Room list with each one's progress.</figcaption></figure>
+            <figure class="shot"><img src="../../assets/img/acervo/d-exportar.webp" alt="Export report on desktop with PDF, Excel and CSV formats and a report preview" width="1600" height="1139" loading="lazy" decoding="async"><figcaption>Report in PDF, Excel or CSV, with a preview.</figcaption></figure>
+          </div>
+          <div class="split">
+            <img class="tablet" src="../../assets/img/acervo/t-itens.webp" alt="Tablet item list with indicators and a barcode scan button" width="800" height="1180" loading="lazy" decoding="async">
+            <figure class="shot"><img src="../../assets/img/acervo/d-concluido.webp" alt="Inventory completed on desktop with summary, committee and the generate report button" width="1600" height="1139" loading="lazy" decoding="async"><figcaption>Inventory completed: summary, committee and report generation.</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="case-section" id="acessibilidade">
+          <span class="label">Accessibility and versions</span>
+          <h2>A WCAG audit before locking the visuals</h2>
+          <p>I checked the contrast of every text against WCAG 2.1 AA and fixed what didn't pass.</p>
+          <ul class="fixes">
+            <li><span class="tag">Fields</span><span><b>2,1:1</b> <span class="ms" aria-hidden="true">arrow_forward</span> <b>5,2:1</b></span><small>#90A1B9 → #4E6079</small></li>
+            <li><span class="tag">Search</span><span><b>1,8:1</b> <span class="ms" aria-hidden="true">arrow_forward</span> <b>4,8:1</b></span><small>#90A1B9 → #4E6079</small></li>
+            <li><span class="tag">Button</span><span><b>3,8:1</b> <span class="ms" aria-hidden="true">arrow_forward</span> <b>4,8:1</b></span><small>#0088B7 → #0176A4</small></li>
+            <li><span class="tag">Logo</span><span><b>9.4 px</b> <span class="ms" aria-hidden="true">arrow_forward</span> <b>12 px</b></span><small>minimum text size</small></li>
+          </ul>
+          <figure class="shot"><img src="../../assets/img/acervo/wcag.webp" alt="WCAG 2.1 AA contrast audit table with element, colors, current contrast, minimum, status and fix" width="1600" height="576" loading="lazy" decoding="async"><figcaption>Full audit: 3 contrasts fixed and 1 size adjusted.</figcaption></figure>
+          <ol class="versions">
+            <li><span class="tag">v0.1</span><div><strong>Initial design</strong><span>Login, home, rooms, items, details and scan. Jost typeface, institutional blue and a neutral scale.</span></div></li>
+            <li><span class="tag">v0.2</span><div><strong>Accessibility</strong><span>WCAG AA contrast fixes and a documented type scale.</span></div></li>
+            <li><span class="tag is-active">v0.3</span><div><strong>Tablet and desktop</strong><span>New screen versions and new components: big numbers, progress bar and pagination.</span></div></li>
+          </ol>
+        </section>
+
+        <section class="case-section" id="prototipos">
+          <span class="label">Prototype</span>
+          <h2>Browse the final version</h2>
+          <p>Already with the usability test changes.</p>
+          <div class="cta-row">
+            <a href="https://www.figma.com/proto/JL3xmMOMysh1kmor4REHDn/Controle-de-Invent%C3%A1rio?node-id=708-7604&amp;viewport=530%2C1002%2C0.28&amp;t=Dryt99HwYHZW8739-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=708%3A7604&amp;page-id=131%3A445" class="btn btn-primary" target="_blank" rel="noopener">Open prototype <span class="ms" aria-hidden="true">open_in_new</span></a>
+          </div>
+        </section>
+      </article>
+    </div>
+
+    <section class="next-case"><div>
+        <span class="label">Next case</span>
+        <p style="margin: 0 auto;"><a href="consciencia.html">ConsciêncIA <span class="ms" aria-hidden="true">arrow_forward</span></a></p>
+      </div>
+    </section>
+  
+        <footer class="site-footer">
+          <span>© <span id="year"></span> Maira Cavalheiro</span>
+          <span><a href="../" style="text-decoration:none">Back to top</a></span>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <script src="../../assets/js/main.js"></script>
+</body>
+</html>

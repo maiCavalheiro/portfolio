@@ -796,3 +796,22 @@ h1, h2, h3, .stat strong, .next-case a {
 .next-v { margin-top: 24px; background: var(--surface); border-radius: 20px; padding: 20px 22px; }
 .next-v .checks { margin-top: 10px; }
 .units .badge { color: var(--sand-ink); }
+
+/* ---------- Seletor de idioma no dock ---------- */
+.dock .lang { position: relative; margin-left: 4px; }
+.dock .lang summary { list-style: none; cursor: pointer; height: 36px; padding: 0 10px; border-radius: 999px; border: 1px solid var(--hair); display: flex; align-items: center; gap: 4px; font: 600 12px var(--mono, monospace); color: var(--ink); }
+.dock .lang summary::-webkit-details-marker { display: none; }
+.dock .lang summary .ms { font-size: 18px; }
+.dock .lang summary:hover, .dock .lang[open] summary { background: var(--surface); }
+.dock .lang ul { position: absolute; right: 0; top: calc(100% + 10px); list-style: none; margin: 0; padding: 6px; background: var(--surface); border-radius: 16px; box-shadow: 0 1px 2px rgba(0,0,0,.08), 0 12px 32px rgba(40,30,20,.16); min-width: 160px; z-index: 50; }
+.dock .lang a { display: flex; gap: 10px; align-items: center; padding: 9px 12px; border-radius: 10px; color: var(--ink); text-decoration: none; font-size: 14px; }
+.dock .lang a b { font: 600 11px var(--mono, monospace); color: var(--ink-2); width: 20px; }
+.dock .lang a:hover { background: var(--bg); }
+.dock .lang a[aria-current] { background: var(--salmon-soft); }
+.dock .lang a[aria-current] b { color: var(--salmon-ink); }
+@media (max-width: 760px) {
+  .dock .lang ul { top: auto; bottom: calc(100% + 12px); }
+  .dock .lang summary { height: 44px; padding: 0 8px; flex-direction: column; justify-content: center; gap: 0; font-size: 10px; border-radius: 16px; }
+}
+.dock nav a { white-space: nowrap; }
+@media (max-width: 520px) { .contact h2 { font-size: clamp(40px, 12.5vw, 56px); overflow-wrap: anywhere; } }

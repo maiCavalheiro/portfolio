@@ -50,7 +50,7 @@ if (homeSections.length && "IntersectionObserver" in window) {
 const today = document.getElementById("today");
 if (today) {
   today.textContent = new Date()
-    .toLocaleDateString("pt-BR", { weekday: "long", day: "2-digit", month: "long" });
+    .toLocaleDateString(({ pt: "pt-BR", en: "en-US", es: "es-ES" })[(document.documentElement.lang || "pt").slice(0, 2)] || "pt-BR", { weekday: "long", day: "2-digit", month: "long" });
 }
 
 // ---------- Links importantes: marca como visto ----------
@@ -118,3 +118,11 @@ document.querySelectorAll(".tabs").forEach((tabs) => {
 // ---------- Ano no rodapé ----------
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
+
+// Fecha o seletor de idioma ao clicar fora ou apertar Esc
+(() => {
+  const d = document.querySelector(".dock .lang");
+  if (!d) return;
+  document.addEventListener("click", (e) => { if (d.open && !d.contains(e.target)) d.open = false; });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && d.open) { d.open = false; d.querySelector("summary").focus(); } });
+})();

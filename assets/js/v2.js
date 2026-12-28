@@ -1,3 +1,11 @@
+// Idioma da página (pt, en, es)
+const LANG = (document.documentElement.lang || "pt").slice(0, 2);
+const LOCALE = { pt: "pt-BR", en: "en-US", es: "es-ES" }[LANG] || "pt-BR";
+const I18N = {
+  pt: { select: "Arraste os post-its e a foto.", sticky: "Clique no quadro pra colar um post-it.", pen: "Clique e arraste pra desenhar.", shape: "Clique e arraste pra desenhar uma forma.", clear: "Quadro limpo.", note: "Texto do post-it", week: ["D", "S", "T", "Q", "Q", "S", "S"] },
+  en: { select: "Drag the sticky notes and the photo.", sticky: "Click the board to add a sticky note.", pen: "Click and drag to draw.", shape: "Click and drag to draw a shape.", clear: "Board cleared.", note: "Sticky note text", week: ["S", "M", "T", "W", "T", "F", "S"] },
+  es: { select: "Arrastra las notas y la foto.", sticky: "Haz clic en el tablero para pegar una nota.", pen: "Haz clic y arrastra para dibujar.", shape: "Haz clic y arrastra para dibujar una forma.", clear: "Tablero limpio.", note: "Texto de la nota", week: ["D", "L", "M", "X", "J", "V", "S"] },
+}[LANG] || {};
 // Portfólio Maira Cavalheiro · v2
 
 const root = document.documentElement;
@@ -37,9 +45,9 @@ if ("IntersectionObserver" in window) {
 // Widget de data
 const d = new Date();
 const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
-set("w-week", d.toLocaleDateString("pt-BR", { weekday: "long" }));
+set("w-week", d.toLocaleDateString(LOCALE, { weekday: "long" }));
 set("w-day", d.getDate());
-set("w-month", d.toLocaleDateString("pt-BR", { month: "long" }));
+set("w-month", d.toLocaleDateString(LOCALE, { month: "long" }));
 set("year", d.getFullYear());
 
 // Links: marca como visto
@@ -96,12 +104,7 @@ projects.forEach((p) => p.addEventListener("pointerenter", () => setTint(p)));
   ink.classList.add("bd-ink"); ink.setAttribute("aria-hidden", "true");
   board.appendChild(ink);
 
-  const HINTS = {
-    select: "Arraste os post-its e a foto.",
-    sticky: "Clique no quadro pra colar um post-it.",
-    pen: "Clique e arraste pra desenhar.",
-    shape: "Clique e arraste pra desenhar uma forma.",
-  };
+  const HINTS = { select: I18N.select, sticky: I18N.sticky, pen: I18N.pen, shape: I18N.shape };
   let tool = "select";
   const setTool = (t) => {
     tool = t; board.dataset.tool = t;
@@ -117,7 +120,7 @@ projects.forEach((p) => p.addEventListener("pointerenter", () => setTint(p)));
       board.querySelectorAll(".bd-user").forEach((n) => n.remove());
       ink.replaceChildren();
       setTool("select");
-      if (hint) hint.textContent = "Quadro limpo.";
+      if (hint) hint.textContent = I18N.clear;
     }
   });
   addEventListener("keydown", (e) => {
@@ -138,7 +141,7 @@ projects.forEach((p) => p.addEventListener("pointerenter", () => setTint(p)));
     s.className = `bd-item sticky sticky--${c} bd-user bd-new`;
     s.setAttribute("data-drag", "");
     s.style.cssText = `left:${x - 100}px;top:${y - 40}px;right:auto;--r:${(Math.random() * 8 - 4).toFixed(1)}deg`;
-    s.innerHTML = '<span class="eyebrow"><span class="ms" aria-hidden="true">sticky_note_2</span> Post-it</span><p contenteditable="true" spellcheck="false" aria-label="Texto do post-it"></p>';
+    s.innerHTML = '<span class="eyebrow"><span class="ms" aria-hidden="true">sticky_note_2</span> Post-it</span><p contenteditable="true" spellcheck="false" aria-label="' + I18N.note + '"></p>';
     board.appendChild(s);
     const p = s.querySelector("p"); p.focus();
     setTool("select");
@@ -213,7 +216,7 @@ projects.forEach((p) => p.addEventListener("pointerenter", () => setTint(p)));
   if (!strip) return;
   const today = new Date();
   const start = new Date(today); start.setDate(today.getDate() - today.getDay());
-  const L = ["D", "S", "T", "Q", "Q", "S", "S"];
+  const L = I18N.week;
   strip.innerHTML = L.map((l, i) => {
     const d = new Date(start); d.setDate(start.getDate() + i);
     const on = d.toDateString() === today.toDateString();
@@ -294,4 +297,12 @@ projects.forEach((p) => p.addEventListener("pointerenter", () => setTint(p)));
   let tm; addEventListener("resize", () => { clearTimeout(tm); tm = setTimeout(run, 120); });
   // as peças entram com animação; mede de novo quando terminam
   setTimeout(run, 1400);
+})();
+
+// Fecha o seletor de idioma ao clicar fora ou apertar Esc
+(() => {
+  const d = document.querySelector(".dock .lang");
+  if (!d) return;
+  document.addEventListener("click", (e) => { if (d.open && !d.contains(e.target)) d.open = false; });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && d.open) { d.open = false; d.querySelector("summary").focus(); } });
 })();
