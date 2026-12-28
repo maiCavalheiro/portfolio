@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecossistema Itaú · Maira Cavalheiro</title>
+  <meta name="description" content="Estudo de caso UX/UI: quatro produtos que levam o Itaú do app e da web até a voz e o smartwatch.">
+  <meta property="og:title" content="Ecossistema Itaú · Maira Cavalheiro">
+  <meta property="og:description" content="Estudo de caso UX/UI: quatro produtos que levam o Itaú do app e da web até a voz e o smartwatch.">
+  <meta property="og:type" content="website">
+  <!-- TODO: adicionar og:image (1200x630) em assets/img/og.png -->
+  <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <script>try{var t=localStorage.getItem("theme");document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Changa+One:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,300..500,0..1,0&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/skin.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="dock">
+    <a href="../" class="me" aria-label="Maira Cavalheiro, início">M</a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="../#hoje"><span class="ms" aria-hidden="true">today</span> Hoje <span class="kbd" aria-hidden="true">1</span></a></li>
+        <li><a href="../#projetos" class="is-active" aria-current="page"><span class="ms" aria-hidden="true">folder_open</span> Projetos <span class="kbd" aria-hidden="true">2</span></a></li>
+        <li><a href="../#sobre"><span class="ms" aria-hidden="true">person</span> Sobre <span class="kbd" aria-hidden="true">3</span></a></li>
+        <li><a href="../#links"><span class="ms" aria-hidden="true">link</span> Links <span class="kbd" aria-hidden="true">4</span></a></li>
+        <li><a href="../#contato"><span class="ms" aria-hidden="true">mail</span> Contato <span class="kbd" aria-hidden="true">5</span></a></li>
+      </ul>
+    </nav>
+    <button class="theme" type="button" aria-label="Alternar tema claro e escuro" title="Alternar tema"><span class="ms ms-moon" aria-hidden="true">dark_mode</span><span class="ms ms-sun" aria-hidden="true">light_mode</span></button>
+  </header>
+  <div class="app">
+
+    <main class="main" id="conteudo">
+      <div class="page">
+
+    <a href="../#projetos" class="back"><span class="ms" aria-hidden="true">arrow_back</span> Voltar aos projetos</a>
+    <section class="case-hero case-hero--clean">
+      <span class="label">Estudo de caso · UX/UI</span>
+      <h1>Ecossistema Itaú<span class="dot">.</span></h1>
+      <p class="lead">Quatro produtos que levam o banco do app e da web até a voz e o pulso do cliente.</p>
+      <dl class="case-meta">
+        <div><dt>Meu papel</dt><dd>Pesquisa, UX e UI</dd></div>
+        <div><dt>Canais</dt><dd>Mobile, web, voz e smartwatch</dd></div>
+        <div><dt>Contexto</dt><dd>Projeto conceitual · EBAC</dd></div>
+        <div><dt>Ferramenta</dt><dd>Figma</dd></div>
+      </dl>
+    </section>
+
+    <div class="case-cover">
+      <img src="../assets/img/itau/capa.webp" alt="Home do internet banking Itaú no desktop e home modular no celular" width="1410" height="990" fetchpriority="high">
+    </div>
+
+    <div class="case-layout">
+      <aside class="case-index" aria-label="Índice do case">
+        <span class="label">Nesta página</span>
+        <ol>
+          <li><a href="#contexto">Contexto</a></li>
+          <li><a href="#pesquisa">Pesquisa</a></li>
+          <li><a href="#decisoes">Decisões</a></li>
+          <li><a href="#teste">Teste</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#fluxos">Fluxos</a></li>
+          <li><a href="#design-system">Design system</a></li>
+          <li><a href="#aprendizados">Aprendizados</a></li>
+        </ol>
+      </aside>
+
+      <article class="case-article">
+
+        <section class="case-section" id="contexto">
+          <span class="label">Contexto</span>
+          <h2>Os clientes do Iti chegaram ao superapp e encontraram atrito</h2>
+          <p>Depois da migração, a confiança caiu justamente quando o cliente precisava se adaptar a um app novo: instabilidade, falhas de usabilidade e mensagens de erro pouco claras.</p>
+          <p class="goal"><span class="tag">Objetivo</span> Um ecossistema de design consistente no app e na web, que são obrigatórios, e também em voz e smartwatch.</p>
+          <ul class="pains">
+            <li><span class="badge">01</span><strong>Excesso de funções</strong><span>Menus demais pra achar o que se usa todo dia.</span></li>
+            <li><span class="badge">02</span><strong>Home igual pra todos</strong><span>Perfis diferentes recebendo a mesma tela.</span></li>
+            <li><span class="badge">03</span><strong>Suporte pouco resolutivo</strong><span>Problemas simples terminando em ligação.</span></li>
+            <li><span class="badge">04</span><strong>Canais pouco explorados</strong><span>Voz e relógio fora da relação com o banco.</span></li>
+          </ul>
+        </section>
+
+        <section class="case-section" id="pesquisa">
+          <span class="label">Pesquisa</span>
+          <h2>O que os usuários pediram</h2>
+          <p>Desk research em avaliações públicas (Reclame Aqui, lojas de apps, Downdetector e redes sociais), formulário com 5 respostas e duas personas com jornada.</p>
+          <div class="stats">
+            <div class="stat"><strong>5 de 5</strong><span>colocariam o Pix na própria tela inicial</span></div>
+            <div class="stat"><strong>4 de 5</strong><span>apontaram a falta de personalização</span></div>
+            <div class="stat"><strong>3 de 5</strong><span>usariam o relógio pra saldo, alertas ou pagamentos</span></div>
+            <div class="stat"><strong>Maioria</strong><span>não se sente confortável com voz</span></div>
+          </div>
+          <p class="muted small">Com 5 respostas, os números indicam direção. A validação viria de testes com uma amostra maior.</p>
+
+          <div class="tabs">
+            <div class="tablist" role="tablist" aria-label="Personas">
+              <button role="tab" id="tab-mariana" aria-controls="panel-mariana" aria-selected="true">Mariana, 26</button>
+              <button role="tab" id="tab-carlos" aria-controls="panel-carlos" aria-selected="false" tabindex="-1">Carlos, 43</button>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="panel-mariana" aria-labelledby="tab-mariana">
+              <blockquote>“Quero um app que atenda às minhas necessidades, sem precisar procurar mil menus só pra achar o que eu mais uso.”</blockquote>
+              <p class="muted">Analista de marketing. Precisa chegar direto ao Pix, ao saldo e ao cartão virtual.</p>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="panel-carlos" aria-labelledby="tab-carlos" hidden>
+              <blockquote>“Não quero perder tempo procurando informações básicas no aplicativo. Só quero algo simples e direto.”</blockquote>
+              <p class="muted">Contador. Precisa ver saldo, faturas e vencimentos com clareza, sem depender de chatbots em que não confia.</p>
+            </div>
+          </div>
+          <p class="note">As duas jornadas quebram no mesmo ponto: quando algo dá errado, o canal de ajuda vira a maior frustração. Daí nasceu a ideia de um assistente que se antecipa ao problema.</p>
+        </section>
+
+        <section class="case-section" id="decisoes">
+          <span class="label">Da pesquisa à decisão</span>
+          <h2>O que descobri e o que decidi</h2>
+          <div class="decisions">
+            <div class="decision"><div><span class="label">Descobri</span><p>Pix, faturas e cartão virtual são os mais desejados na home.</p></div><div><span class="label">Decidi</span><p><strong>Interface modular:</strong> o cliente monta a tela inicial com os blocos que mais usa.</p></div></div>
+            <div class="decision"><div><span class="label">Descobri</span><p>Quem precisa de suporte tenta resolver sozinho e se frustra.</p></div><div><span class="label">Decidi</span><p><strong>Assistente digital proativo:</strong> resolve no próprio canal e avisa antes do problema crescer.</p></div></div>
+            <div class="decision"><div><span class="label">Descobri</span><p>A voz não agrada à maioria, mas é decisiva pra quem tem dificuldade com telas.</p></div><div><span class="label">Decidi</span><p><strong>Assistente de voz:</strong> linguagem simples, pensado pra idosos e PcD.</p></div></div>
+            <div class="decision"><div><span class="label">Descobri</span><p>3 de 5 usariam o relógio pra alertas e confirmar pagamentos.</p></div><div><span class="label">Decidi</span><p><strong>Smartwatch:</strong> interações rápidas e respostas em tempo real.</p></div></div>
+          </div>
+          <p class="question"><span class="label">A pergunta que guiou o projeto</span>O que cada canal acrescenta à vida do cliente?</p>
+          <ul class="pills-row">
+            <li><span class="tag">Hub</span> App e web concentram a gestão. Os outros canais resolvem o rápido e devolvem o cliente pra lá.</li>
+            <li><span class="tag">Segurança</span> Pagamentos e transferências sempre pedem confirmação no app.</li>
+            <li><span class="tag">Contexto</span> Quem chega por um alerta encontra o assunto já aberto no canal seguinte.</li>
+          </ul>
+        </section>
+
+        <section class="case-section" id="teste">
+          <span class="label">Teste de usabilidade · wireframes</span>
+          <h2>3 pessoas, 4 soluções, 36 tarefas</h2>
+          <p>Teste moderado com wireframes de baixa fidelidade, em 15 e 17/11/2025, com participantes de 36, 37 e 65 anos.</p>
+          <div class="stats">
+            <div class="stat"><strong>36 de 36</strong><span>tarefas concluídas</span></div>
+            <div class="stat"><strong>2</strong><span>erros, os dois recuperados sem ajuda</span></div>
+            <div class="stat"><strong>4 de 4</strong><span>protótipos dentro do tempo esperado</span></div>
+            <div class="stat"><strong>0</strong><span>sinais de frustração</span></div>
+          </div>
+          <h3 class="h3">Do wireframe ao final: 6 ajustes aplicados</h3>
+          <div class="ba">
+            <figure><div class="ba-pair"><img class="screen" src="../assets/img/itau/telas/wf-modular-editar.webp" alt="Wireframe da edição de atalhos em cinza" width="393" height="852" loading="lazy" decoding="async"><img class="screen" src="../assets/img/itau/telas/modular-editar.webp" alt="Versão final da edição de atalhos com botões vermelhos de remover e verdes de adicionar" width="393" height="852" loading="lazy" decoding="async"></div><figcaption><span class="tag">Modular</span> Botões + e − maiores e com cor. A P2, de 65 anos, foi quem mais sentiu os alvos pequenos.</figcaption></figure>
+            <figure><div class="ba-pair dark"><img class="watch" src="../assets/img/itau/telas/wf-relogio.webp" alt="Wireframe do alerta no relógio" width="208" height="248" loading="lazy" decoding="async"><img class="watch" src="../assets/img/itau/telas/relogio-2.webp" alt="Alerta final no relógio com valor, final do cartão e botão Contestar ou confirmar compra" width="208" height="248" loading="lazy" decoding="async"></div><figcaption><span class="tag">Relógio</span> Contestar a partir do próprio alerta e mostrar o final do cartão.</figcaption></figure>
+          </div>
+          <ul class="checks">
+            <li>Botão de editar separado do “Ver mais”</li>
+            <li>Edição de atalhos em grade, com ícones maiores</li>
+            <li>Assistente de voz também dentro do app</li>
+          </ul>
+        </section>
+
+        <section class="case-section" id="produtos">
+          <span class="label">O ecossistema</span>
+          <h2>4 soluções, cada uma no app, na web e num terceiro canal</h2>
+
+          <div class="product-v">
+            <div class="product-head">
+              <span class="badge">01</span>
+              <div><h3>Interface modular</h3><p>O cliente escolhe e organiza os blocos da home, como Pix, cofrinho e faturas. Pra Mariana: o que ela mais usa, logo na abertura.</p></div>
+            </div>
+            <div class="stage"><img class="screen" src="../assets/img/itau/telas/modular-home.webp" alt="Home do app com saldo e atalhos" width="393" height="852" loading="lazy" decoding="async"><img class="screen" src="../assets/img/itau/telas/modular-atalhos.webp" alt="Modal Seus atalhos com todos os atalhos em grade" width="393" height="852" loading="lazy" decoding="async"><img class="screen" src="../assets/img/itau/telas/modular-editar.webp" alt="Lista editável para remover, adicionar e reordenar atalhos" width="393" height="852" loading="lazy" decoding="async"><img class="screen" src="../assets/img/itau/telas/modular-home-nova.webp" alt="Home do app já com a nova ordem de atalhos" width="393" height="852" loading="lazy" decoding="async"></div>
+            <ol class="mini-steps"><li>Toca em “Editar” nos atalhos</li><li>Adiciona, remove ou arrasta pra reordenar</li><li>Salva e a home volta do seu jeito</li></ol>
+            <figure class="shot"><img src="../assets/img/itau/telas/modular-web-modal.webp" alt="Internet banking com a modal para adicionar, remover e ordenar atalhos sobre a home" width="1400" height="996" loading="lazy" decoding="async"><figcaption>Web: a mesma edição numa modal sobre a home.</figcaption></figure>
+            <a href="https://www.figma.com/proto/4E0HbmHjUcMu56crLjo6Cr/Ecossistema-Ita%C3%BA?node-id=337-1949&starting-point-node-id=337%3A1949&scaling=scale-down" class="btn btn-ghost" target="_blank" rel="noopener">Abrir protótipo no Figma <span class="ms" aria-hidden="true">open_in_new</span></a>
+          </div>
+
+          <div class="product-v">
+            <div class="product-head">
+              <span class="badge">02</span>
+              <div><h3>Assistente digital</h3><p>Resolve no próprio canal e se antecipa: avisa sobre a entrega do cartão, compras fora do padrão e dá dicas de gastos. Responde ao ponto em que as duas jornadas quebravam.</p></div>
+            </div>
+            <div class="stage"><img class="screen" src="../assets/img/itau/telas/chat-notificacao.webp" alt="Tela de bloqueio com notificação do assistente Itaú sobre atraso no envio do cartão" width="393" height="852" loading="lazy" decoding="async"><img class="screen" src="../assets/img/itau/telas/chat-conversa.webp" alt="Chat explicando o status da entrega do cartão e oferecendo ativar alertas" width="393" height="852" loading="lazy" decoding="async"><img class="screen" src="../assets/img/itau/telas/chat-fim.webp" alt="Chat encerrando o atendimento com opções de ativar notificações" width="393" height="852" loading="lazy" decoding="async"></div>
+            <ol class="mini-steps"><li>A notificação abre o chat já com o contexto</li><li>O assistente propõe a solução</li><li>O cliente confirma sem ligar pra central</li></ol>
+            <figure class="shot"><img src="../assets/img/itau/telas/chat-web.webp" alt="Internet banking com o chat flutuante do assistente aberto sobre a home" width="1400" height="996" loading="lazy" decoding="async"><figcaption>Web: chat flutuante com respostas prontas, sobre a própria home.</figcaption></figure>
+            <a href="https://www.figma.com/proto/4E0HbmHjUcMu56crLjo6Cr/Ecossistema-Ita%C3%BA?node-id=411-4143&starting-point-node-id=411%3A4143&scaling=min-zoom" class="btn btn-ghost" target="_blank" rel="noopener">Abrir protótipo no Figma <span class="ms" aria-hidden="true">open_in_new</span></a>
+          </div>
+
+          <div class="product-v">
+            <div class="product-head">
+              <span class="badge">03</span>
+              <div><h3>Assistente de voz</h3><p>Saldo, extrato, limite, entrega do cartão e alertas na Alexa, no Google Assistente e dentro do app. Aqui o trabalho foi desenhar conversas.</p></div>
+            </div>
+            <figure class="shot"><img src="../assets/img/itau/telas/voz-dialogo.webp" alt="Fluxogramas dos diálogos de voz em fundo escuro, com perguntas e decisões em laranja" width="1400" height="873" loading="lazy" decoding="async"><figcaption>Roteiros de diálogo: em cada etapa, o cliente escolhe o próximo passo.</figcaption></figure>
+            <div class="split">
+              <img class="screen" src="../assets/img/itau/telas/voz-app.webp" alt="Tela do app para conectar o assistente de voz e ver comandos disponíveis" width="393" height="852" loading="lazy" decoding="async">
+              <figure class="shot"><img src="../assets/img/itau/telas/voz-web.webp" alt="Tela Assistente de Voz no internet banking com Google Assistente, Alexa, comandos e privacidade" width="1400" height="996" loading="lazy" decoding="async"><figcaption>Configuração na web: vincular o assistente e decidir o que a voz pode dizer. Operação de risco só com confirmação no app.</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="product-v">
+            <div class="product-head">
+              <span class="badge">04</span>
+              <div><h3>Assistente no smartwatch</h3><p>Alertas e decisões rápidas no pulso, sem pegar o celular. Saldo oculto por padrão: o cliente decide o que aparece.</p></div>
+            </div>
+            <div class="stage dark"><img class="watch" src="../assets/img/itau/telas/relogio-1.webp" alt="Notificação no relógio: transação fora do padrão" width="208" height="248" loading="lazy" decoding="async"><img class="watch" src="../assets/img/itau/telas/relogio-2.webp" alt="Detalhes da compra no relógio" width="208" height="248" loading="lazy" decoding="async"><img class="watch" src="../assets/img/itau/telas/relogio-3.webp" alt="Escolha entre confirmar e contestar a compra" width="208" height="248" loading="lazy" decoding="async"><img class="watch" src="../assets/img/itau/telas/relogio-4.webp" alt="Compra contestada e cartão bloqueado" width="208" height="248" loading="lazy" decoding="async"><img class="watch" src="../assets/img/itau/telas/relogio-5.webp" alt="Compra confirmada" width="208" height="248" loading="lazy" decoding="async"></div>
+            <ol class="mini-steps"><li>Recebe o aviso da transação</li><li>Toca em “Contestar” ali mesmo</li><li>Vê a confirmação e o caso segue no app</li></ol>
+            <div class="split">
+              <img class="screen" src="../assets/img/itau/telas/relogio-app.webp" alt="App mostrando a compra contestada e o status do caso" width="393" height="852" loading="lazy" decoding="async">
+              <figure class="shot"><img src="../assets/img/itau/telas/relogio-web.webp" alt="Central de alertas de segurança no internet banking com a transação suspeita" width="1400" height="996" loading="lazy" decoding="async"><figcaption>Web: central de alertas com a transação suspeita e o histórico.</figcaption></figure>
+            </div>
+            <a href="https://www.figma.com/proto/4E0HbmHjUcMu56crLjo6Cr/Ecossistema-Ita%C3%BA?node-id=469-5758&starting-point-node-id=469%3A5758&scaling=scale-down" class="btn btn-ghost" target="_blank" rel="noopener">Abrir protótipo no Figma <span class="ms" aria-hidden="true">open_in_new</span></a>
+          </div>
+        </section>
+
+        <section class="case-section" id="fluxos">
+          <span class="label">Fluxos entre canais</span>
+          <h2>Jornadas que atravessam o ecossistema</h2>
+          <div class="flows">
+            <div class="flow"><div class="flow-head"><h3>Compra fora do padrão</h3><p>Começa no relógio, termina no app</p></div><ol class="flow-steps"><li><span class="tag">Relógio</span><span>Aviso de transação fora do padrão</span></li><li><span class="tag">Relógio</span><span>Toca em “Contestar”</span></li><li><span class="tag">Relógio</span><span>Compra contestada e cartão bloqueado</span></li><li><span class="tag">App</span><span>Acompanha e pede novo cartão</span></li></ol></div>
+            <div class="flow"><div class="flow-head"><h3>Cartão que não chegou</h3><p>A home puxa o atendimento</p></div><ol class="flow-steps"><li><span class="tag">App</span><span>Card “Assistente Itaú” na home</span></li><li><span class="tag">Chatbot</span><span>Propõe pedir um novo cartão</span></li><li><span class="tag">Chatbot</span><span>Cliente confirma no chat</span></li><li><span class="tag">Voz</span><span>“Alexa, status do meu cartão Itaú”</span></li></ol></div>
+            <div class="flow"><div class="flow-head"><h3>Ativar a voz</h3><p>Configura no app, usa fora dele</p></div><ol class="flow-steps"><li><span class="tag">App e web</span><span>Menu › Assistente de voz</span></li><li><span class="tag">App e web</span><span>Conecta e define privacidade</span></li><li><span class="tag">Voz</span><span>Consulta saldo, entrega e alertas</span></li><li><span class="tag">App</span><span>Operação de risco pede confirmação</span></li></ol></div>
+          </div>
+        </section>
+
+        <section class="case-section" id="design-system">
+          <span class="label">Design system</span>
+          <h2>Uma linguagem visual em todos os canais</h2>
+          <p>Itaú Display em escala responsiva, grids de 4, 8 e 12 colunas (393, 768 e 1440 px) e uma biblioteca compartilhada pelos quatro produtos.</p>
+          <figure class="shot"><img src="../assets/img/itau/ds-telas.webp" alt="A mesma home no desktop, no tablet e no celular" width="1578" height="1020" loading="lazy" decoding="async"><figcaption>Mesma home no desktop, no tablet e no celular.</figcaption></figure>
+          <div class="ds-row">
+            <div class="card"><span class="tag">Marca</span><ul class="sw"><li><span class="chip" style="background:#FF6200"></span><span><strong>Primary</strong><code>#FF6200</code><small>Ação principal</small></span></li><li><span class="chip" style="background:#F88104"></span><span><strong>Secondary</strong><code>#F88104</code><small>Destaque</small></span></li><li><span class="chip" style="background:#FA9F09"></span><span><strong>Tertiary</strong><code>#FA9F09</code><small>Hover</small></span></li></ul></div>
+            <div class="card"><span class="tag">Semânticas</span><ul class="sw"><li><span class="chip" style="background:#1B7A2E"></span><span><strong>Sucesso</strong><code>#1B7A2E</code><small>Transação aprovada</small></span></li><li><span class="chip" style="background:#CC1A1A"></span><span><strong>Erro</strong><code>#CC1A1A</code><small>Contestação</small></span></li><li><span class="chip" style="background:#E67E00"></span><span><strong>Atenção</strong><code>#E67E00</code><small>Alerta pendente</small></span></li><li><span class="chip" style="background:#0057B8"></span><span><strong>Informação</strong><code>#0057B8</code><small>Status</small></span></li></ul></div>
+          </div>
+          <div class="split even">
+            <figure class="shot"><img src="../assets/img/itau/botoes.webp" alt="Grade de botões em 6 estados, com e sem ícone" width="1600" height="763" loading="lazy" decoding="async"><figcaption>Botões em 3 tamanhos e 6 estados.</figcaption></figure>
+            <figure class="shot"><img src="../assets/img/itau/biblioteca.webp" alt="Componentes da biblioteca: atalhos, botão do assistente e itens de lista editáveis" width="1128" height="1020" loading="lazy" decoding="async"><figcaption>Atalhos, botão do assistente e lista editável.</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="case-section" id="aprendizados">
+          <span class="label">Aprendizados</span>
+          <h2>O que levo deste projeto</h2>
+          <ul class="learn">
+            <li>Cada canal pede uma solução própria, ligada a uma dor específica.</li>
+            <li>Consistência entre pontos de contato importa mesmo com canais diferentes.</li>
+            <li>Projetar pra voz significa desenhar fluxos de conversa em vez de telas.</li>
+            <li>Toda descoberta da pesquisa precisa virar uma decisão concreta.</li>
+          </ul>
+          <h3 class="h3">Próximos passos</h3>
+          <ul class="backlog">
+            <li><span class="tag is-active">Alta</span> Segunda rodada de teste com o protótipo final, incluindo a web.</li>
+            <li><span class="tag is-active">Alta</span> Confirmar a identidade antes de dados sensíveis na voz (dúvida de 2 de 3 participantes).</li>
+            <li><span class="tag">Média</span> Ampliar a amostra com pessoas com deficiência visual.</li>
+            <li><span class="tag">Baixa</span> Avisos pelo WhatsApp, após análise de risco de golpe.</li>
+          </ul>
+        </section>
+      </article>
+    </div>
+
+    <section class="next-case"><div>
+        <span class="label">Próximo case</span>
+        <p style="margin: 0 auto;"><a href="acervo.html">App de Digitalização de Inventário <span class="ms" aria-hidden="true">arrow_forward</span></a></p>
+      </div>
+    </section>
+  
+        <footer class="site-footer">
+          <span>© <span id="year"></span> Maira Cavalheiro</span>
+          <span><a href="../" style="text-decoration:none">Voltar ao início</a></span>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

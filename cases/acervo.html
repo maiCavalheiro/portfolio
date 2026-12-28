@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Acervo · App de inventário patrimonial · Maira Cavalheiro</title>
+  <meta name="description" content="Estudo de caso UX/UI: Acervo, app que leva o inventário patrimonial da universidade do papel pro celular, tablet e desktop.">
+  <meta property="og:title" content="App de Digitalização de Inventário · Maira Cavalheiro">
+  <meta property="og:description" content="Estudo de caso UX/UI: Acervo, app que leva o inventário patrimonial da universidade do papel pro celular, tablet e desktop.">
+  <meta property="og:type" content="website">
+  <!-- TODO: adicionar og:image (1200x630) em assets/img/og.png -->
+  <meta name="theme-color" content="#F5F5F7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <script>try{var t=localStorage.getItem("theme");document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Changa+One:ital@0;1&family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,300..500,0..1,0&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/skin.css">
+</head>
+<body class="case-acervo">
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="dock">
+    <a href="../" class="me" aria-label="Maira Cavalheiro, início">M</a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="../#hoje"><span class="ms" aria-hidden="true">today</span> Hoje <span class="kbd" aria-hidden="true">1</span></a></li>
+        <li><a href="../#projetos" class="is-active" aria-current="page"><span class="ms" aria-hidden="true">folder_open</span> Projetos <span class="kbd" aria-hidden="true">2</span></a></li>
+        <li><a href="../#sobre"><span class="ms" aria-hidden="true">person</span> Sobre <span class="kbd" aria-hidden="true">3</span></a></li>
+        <li><a href="../#links"><span class="ms" aria-hidden="true">link</span> Links <span class="kbd" aria-hidden="true">4</span></a></li>
+        <li><a href="../#contato"><span class="ms" aria-hidden="true">mail</span> Contato <span class="kbd" aria-hidden="true">5</span></a></li>
+      </ul>
+    </nav>
+    <button class="theme" type="button" aria-label="Alternar tema claro e escuro" title="Alternar tema"><span class="ms ms-moon" aria-hidden="true">dark_mode</span><span class="ms ms-sun" aria-hidden="true">light_mode</span></button>
+  </header>
+  <div class="app">
+
+    <main class="main" id="conteudo">
+      <div class="page">
+
+    <a href="../#projetos" class="back"><span class="ms" aria-hidden="true">arrow_back</span> Voltar aos projetos</a>
+    <section class="case-hero case-hero--clean">
+      <span class="label">Estudo de caso · UX/UI</span>
+      <h1>Acervo<span class="dot">.</span></h1>
+      <p class="lead">Um app que leva o inventário patrimonial da universidade do papel pro celular, o tablet e o computador.</p>
+      <dl class="case-meta">
+        <div><dt>Meu papel</dt><dd>Pesquisa, UX e UI</dd></div>
+        <div><dt>Plataformas</dt><dd>Mobile, tablet e desktop</dd></div>
+        <div><dt>Contexto</dt><dd>Projeto de curso · EBAC</dd></div>
+        <div><dt>Ferramenta</dt><dd>Figma</dd></div>
+      </dl>
+    </section>
+
+    <div class="case-cover">
+      <img src="../assets/img/acervo/capa.webp" alt="Tela de login do app Acervo, Sistema de Controle de Inventário, num celular" width="1600" height="1031" fetchpriority="high">
+    </div>
+
+    <div class="case-layout">
+      <aside class="case-index" aria-label="Índice do case">
+        <span class="label">Nesta página</span>
+        <ol>
+          <li><a href="#contexto">Contexto</a></li>
+          <li><a href="#pesquisa">Pesquisa</a></li>
+          <li><a href="#decisoes">Decisões</a></li>
+          <li><a href="#fluxo">Fluxo</a></li>
+          <li><a href="#teste">Teste</a></li>
+          <li><a href="#telas">Telas</a></li>
+          <li><a href="#acessibilidade">Acessibilidade</a></li>
+          <li><a href="#prototipos">Protótipo</a></li>
+        </ol>
+      </aside>
+
+      <article class="case-article">
+
+        <section class="case-section" id="contexto">
+          <span class="label">Contexto</span>
+          <h2>O inventário ainda era feito com papel, caneta e planilha</h2>
+          <p>Todo ano, uma comissão de servidores confere sala por sala onde está cada bem da universidade: notebooks, telefones, móveis e itens emprestados a alunos. Muita coisa muda de lugar ao longo do ano, e o trabalho exige várias pessoas pra conferir, anotar códigos, registrar o estado de cada item e listar o que sumiu.</p>
+          <p class="goal"><span class="tag">Objetivo</span> Tornar o levantamento de bens mais rápido, organizado e menos trabalhoso.</p>
+          <ul class="pains">
+            <li><span class="badge">01</span><strong>Itens difíceis de achar</strong><span>Só pela descrição, sem foto, quem não é da área técnica se perde.</span></li>
+            <li><span class="badge">02</span><strong>Conferência manual</strong><span>Marcação à caneta numa lista impressa, sujeita a erro e perda de dados.</span></li>
+            <li><span class="badge">03</span><strong>Bens que mudam de sala</strong><span>Sem rastreio de quem levou o quê pra onde.</span></li>
+            <li><span class="badge">04</span><strong>Relatório montado à mão</strong><span>Juntar todas as listas no fim é a parte mais cansativa.</span></li>
+          </ul>
+        </section>
+
+        <section class="case-section" id="pesquisa">
+          <span class="label">Pesquisa</span>
+          <h2>Ouvi quem faz o inventário antes de desenhar</h2>
+          <p>Desk research nos manuais da UFMS, benchmark de 4 apps públicos de patrimônio, uma entrevista em profundidade com um servidor da comissão e um formulário online com 6 respostas.</p>
+          <div class="stats">
+            <div class="stat"><strong>5 de 6</strong><span>já tinham participado da comissão de inventário</span></div>
+            <div class="stat"><strong>Planilha</strong><span>era a principal ferramenta usada</span></div>
+            <div class="stat"><strong>Conferir</strong><span>os bens foi a etapa mais difícil, no formulário e na entrevista</span></div>
+            <div class="stat"><strong>2019</strong><span>última atualização do app da UFMS, só pra Android</span></div>
+          </div>
+          <p class="muted small">As funções mais pedidas: leitura de código, cadastro rápido, foto e observações por item e relatório automático.</p>
+
+          <figure class="shot wide-shot">
+            <img src="../assets/img/acervo/jornada.webp" alt="Mapa da jornada do usuário em quatro etapas: convite pra comissão, reunião, realização do inventário e relatório, com o que a pessoa faz, pensa e sente" width="1600" height="675" loading="lazy" decoding="async">
+            <figcaption>Jornada do usuário: o ponto mais baixo é a conferência, quando não dá pra identificar o item só pela descrição.</figcaption>
+          </figure>
+
+          <div class="tabs">
+            <div class="tablist" role="tablist" aria-label="Personas">
+              <button role="tab" id="tab-marcelo" aria-controls="panel-marcelo" aria-selected="true">Marcelo, 36</button>
+              <button role="tab" id="tab-ana" aria-controls="panel-ana" aria-selected="false" tabindex="-1">Ana Paula, 29</button>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="panel-marcelo" aria-labelledby="tab-marcelo">
+              <blockquote>“Quero uma forma de simplificar o processo de inventário.”</blockquote>
+              <p class="muted">Técnico administrativo e líder da comissão. Usa lista impressa pra marcar os itens e quer fotos dos bens e listas por sala.</p>
+            </div>
+            <div class="tabpanel" role="tabpanel" id="panel-ana" aria-labelledby="tab-ana" hidden>
+              <blockquote>“Quero ajudar os meus colegas, mas também tenho outras demandas para cumprir.”</blockquote>
+              <p class="muted">Auxiliar administrativa, nunca participou da comissão. Precisa identificar bens que não conhece, com instruções claras.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-section" id="decisoes">
+          <span class="label">Da pesquisa à decisão</span>
+          <h2>O que descobri e o que decidi</h2>
+          <div class="decisions">
+            <div class="decision"><div><span class="label">Descobri</span><p>Itens são difíceis de identificar só pela descrição.</p></div><div><span class="label">Decidi</span><p><strong>Foto e código de patrimônio</strong> em destaque em cada item.</p></div></div>
+            <div class="decision"><div><span class="label">Descobri</span><p>A conferência manual é lenta e gera erros.</p></div><div><span class="label">Decidi</span><p><strong>Leitura do código de barras</strong> pela câmera, com digitação manual se a câmera falhar.</p></div></div>
+            <div class="decision"><div><span class="label">Descobri</span><p>A lista única e longa confunde a equipe.</p></div><div><span class="label">Decidi</span><p><strong>Itens organizados por sala</strong>, com o progresso de cada uma.</p></div></div>
+            <div class="decision"><div><span class="label">Descobri</span><p>Montar o relatório final é a etapa mais cansativa.</p></div><div><span class="label">Decidi</span><p><strong>Relatório gerado no fim</strong>, pra baixar ou enviar por e-mail.</p></div></div>
+          </div>
+          <div class="split even split-media">
+            <figure class="shot"><img src="../assets/img/acervo/grid.webp" alt="Grid de priorização por impacto e viabilidade; no quadrante home run estão o app com bens cadastrados com foto e incluir fotos dos bens nas listas" width="1200" height="1055" loading="lazy" decoding="async"><figcaption>Grid de priorização: foto dos bens e app com os bens cadastrados ficaram no “home run”.</figcaption></figure>
+            <div class="needs">
+              <span class="label">Needs statement</span>
+              <p>Marcelo, técnico administrativo da UFMS, precisa de um jeito de <strong>simplificar o processo de inventário</strong> para que o levantamento de bens seja menos trabalhoso.</p>
+              <p>Ana Paula, auxiliar administrativa, precisa de um jeito de <strong>identificar os bens de forma mais clara</strong> para encontrar os itens listados com mais facilidade.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-section" id="fluxo">
+          <span class="label">Fluxo</span>
+          <h2>Do login ao relatório em 6 etapas</h2>
+          <ol class="flow-line">
+            <li><span class="badge">1</span><strong>Entrar</strong><span>Login e dados iniciais do inventário</span></li>
+            <li><span class="badge">2</span><strong>Escolher a sala</strong><span>Lista de salas com progresso</span></li>
+            <li><span class="badge">3</span><strong>Achar o item</strong><span>Lista com foto e código de patrimônio</span></li>
+            <li><span class="badge">4</span><strong>Escanear</strong><span>Câmera ou código digitado à mão</span></li>
+            <li><span class="badge">5</span><strong>Concluir</strong><span>Sala e inventário finalizados</span></li>
+            <li><span class="badge">6</span><strong>Relatório</strong><span>Baixar ou enviar por e-mail</span></li>
+          </ol>
+          <div class="stage"><img class="screen" src="../assets/img/acervo/m-salas.webp" alt="Lista de salas com a barra de progresso de cada uma" width="480" height="1041" loading="lazy" decoding="async"><img class="screen" src="../assets/img/acervo/m-itens.webp" alt="Lista de itens da sala com foto, código de patrimônio e caixinha de conferência" width="480" height="1041" loading="lazy" decoding="async"><img class="screen" src="../assets/img/acervo/m-scan.webp" alt="Tela de leitura do código de barras pela câmera" width="480" height="1041" loading="lazy" decoding="async"><img class="screen" src="../assets/img/acervo/m-manual.webp" alt="Teclado numérico para digitar o código do patrimônio manualmente" width="480" height="1041" loading="lazy" decoding="async"></div>
+          <details class="more">
+            <summary><span class="ms" aria-hidden="true">account_tree</span> Ver o diagrama de fluxo completo</summary>
+            <img src="../assets/img/acervo/fluxo.webp" alt="Diagrama do fluxo do inventário, do login à geração e envio do relatório, com os caminhos para item não encontrado e câmera não autorizada" width="900" height="2536" loading="lazy" decoding="async">
+          </details>
+        </section>
+
+        <section class="case-section" id="teste">
+          <span class="label">Teste de usabilidade · protótipo</span>
+          <h2>3 membros da comissão, 5 tarefas, 15 de 15 concluídas</h2>
+          <p>Teste moderado em 09/09/2025 com quem faz o inventário de verdade: Jorge, técnico de informática; Oscar, presidente da comissão; e Vagner, técnico administrativo.</p>
+          <div class="stats">
+            <div class="stat"><strong>15 de 15</strong><span>tarefas concluídas</span></div>
+            <div class="stat"><strong>3 de 5</strong><span>tarefas sem nenhum erro</span></div>
+            <div class="stat"><strong>5</strong><span>erros, todos recuperados, só 1 com ajuda</span></div>
+            <div class="stat"><strong>2 tarefas</strong><span>concentraram todos os erros</span></div>
+          </div>
+          <p class="note"><strong>O que travou:</strong> a caixinha da lista e o botão “encontrado” faziam a mesma coisa. Os três marcaram a caixinha primeiro e acharam redundante ter os dois.</p>
+          <h3 class="h3">Do wireframe ao final</h3>
+          <div class="ba">
+            <figure><div class="ba-pair"><img class="screen" src="../assets/img/acervo/wf-itens.webp" alt="Wireframe da lista de itens em cinza, todos com o mesmo nome e sem foto" width="480" height="1041" loading="lazy" decoding="async"><img class="screen" src="../assets/img/acervo/m-itens.webp" alt="Lista final com foto de cada bem, código de patrimônio em destaque e caixinha de conferência" width="480" height="1041" loading="lazy" decoding="async"></div><figcaption><span class="tag">Lista</span> Código de patrimônio em destaque e marcação direto na caixinha, sugestões de Oscar e Vagner.</figcaption></figure>
+            <figure><div class="ba-pair"><img class="screen" src="../assets/img/acervo/wf-inicio.webp" alt="Wireframe da tela inicial com botão Começar inventário e quatro atalhos" width="480" height="1041" loading="lazy" decoding="async"><img class="screen" src="../assets/img/acervo/m-inicio.webp" alt="Tela inicial final com saudação, botão Iniciar inventário e atalhos" width="480" height="1041" loading="lazy" decoding="async"></div><figcaption><span class="tag">Início</span> Jorge gostou de ter outras opções além de iniciar o inventário. A estrutura ficou.</figcaption></figure>
+          </div>
+          <ul class="checks">
+            <li>Marcar como encontrado direto na lista</li>
+            <li>Listas separadas por sala</li>
+            <li>Número do patrimônio na visualização rápida</li>
+            <li>Cadastrar um item novo durante o inventário</li>
+          </ul>
+        </section>
+
+        <section class="case-section" id="telas">
+          <span class="label">Produto final</span>
+          <h2>Feedback claro em cada passo</h2>
+          <p>Cada ação tem uma resposta visual: item encontrado, item não localizado, sala concluída e relatório gerado.</p>
+          <div class="stage"><img class="screen" src="../assets/img/acervo/a-encontrado.gif" alt="Animação: item encontrado, com o ícone de confirmação e a foto do bem" width="786" height="1704" loading="lazy" decoding="async"><img class="screen" src="../assets/img/acervo/a-nao-encontrado.gif" alt="Animação: item não localizado, com opções de tentar de novo ou cadastrar novo item" width="786" height="1704" loading="lazy" decoding="async"><img class="screen" src="../assets/img/acervo/a-sala.gif" alt="Animação: sala concluída com confete" width="394" height="852" loading="lazy" decoding="async"><img class="screen" src="../assets/img/acervo/a-exportar.gif" alt="Animação: relatório gerado com sucesso" width="394" height="852" loading="lazy" decoding="async"></div>
+          <ol class="mini-steps"><li>Encontrou: confirma o item com a foto ao lado</li><li>Não achou: tenta de novo ou cadastra um item novo</li><li>Terminou: escolhe baixar ou enviar o relatório</li></ol>
+
+          <h3 class="h3">Também no tablet e no computador</h3>
+          <p>A versão 0.3 levou as telas pro tablet e pro desktop, com resumo em números, progresso por sala e pré-visualização do relatório.</p>
+          <figure class="shot"><img src="../assets/img/acervo/a-d-sala.gif" alt="Animação no desktop: sala concluída, com a lista de itens e os indicadores de conferência" width="1440" height="1024" loading="lazy" decoding="async"><figcaption>Desktop: lista da sala com indicadores e a confirmação de sala concluída.</figcaption></figure>
+          <div class="split even">
+            <figure class="shot"><img src="../assets/img/acervo/d-salas.webp" alt="Lista de salas no desktop com total, finalizadas, em andamento e não iniciadas, e tabela de progresso" width="1600" height="1138" loading="lazy" decoding="async"><figcaption>Lista de salas com o progresso de cada uma.</figcaption></figure>
+            <figure class="shot"><img src="../assets/img/acervo/d-exportar.webp" alt="Exportar relatório no desktop com formatos PDF, Excel e CSV e pré-visualização do relatório" width="1600" height="1139" loading="lazy" decoding="async"><figcaption>Relatório em PDF, Excel ou CSV, com pré-visualização.</figcaption></figure>
+          </div>
+          <div class="split">
+            <img class="tablet" src="../assets/img/acervo/t-itens.webp" alt="Lista de itens no tablet com indicadores e botão de ler código de barras" width="800" height="1180" loading="lazy" decoding="async">
+            <figure class="shot"><img src="../assets/img/acervo/d-concluido.webp" alt="Inventário concluído no desktop com resumo, comissão e botão de gerar relatório" width="1600" height="1139" loading="lazy" decoding="async"><figcaption>Inventário concluído: resumo, comissão e geração do relatório.</figcaption></figure>
+          </div>
+        </section>
+
+        <section class="case-section" id="acessibilidade">
+          <span class="label">Acessibilidade e versões</span>
+          <h2>Auditoria WCAG antes de fechar o visual</h2>
+          <p>Revisei o contraste de todos os textos pelo WCAG 2.1 AA e corrigi o que não passava.</p>
+          <ul class="fixes">
+            <li><span class="tag">Campos</span><span><b>2,1:1</b> <span class="ms" aria-hidden="true">arrow_forward</span> <b>5,2:1</b></span><small>#90A1B9 → #4E6079</small></li>
+            <li><span class="tag">Busca</span><span><b>1,8:1</b> <span class="ms" aria-hidden="true">arrow_forward</span> <b>4,8:1</b></span><small>#90A1B9 → #4E6079</small></li>
+            <li><span class="tag">Botão</span><span><b>3,8:1</b> <span class="ms" aria-hidden="true">arrow_forward</span> <b>4,8:1</b></span><small>#0088B7 → #0176A4</small></li>
+            <li><span class="tag">Logo</span><span><b>9,4 px</b> <span class="ms" aria-hidden="true">arrow_forward</span> <b>12 px</b></span><small>tamanho mínimo de texto</small></li>
+          </ul>
+          <figure class="shot"><img src="../assets/img/acervo/wcag.webp" alt="Tabela da auditoria de contraste WCAG 2.1 nível AA com elemento, cores, contraste atual, mínimo, status e correção" width="1600" height="576" loading="lazy" decoding="async"><figcaption>Auditoria completa: 3 contrastes corrigidos e 1 tamanho ajustado.</figcaption></figure>
+          <ol class="versions">
+            <li><span class="tag">v0.1</span><div><strong>Design inicial</strong><span>Login, início, salas, itens, detalhes e scan. Família Jost, azul institucional e escala neutra.</span></div></li>
+            <li><span class="tag">v0.2</span><div><strong>Acessibilidade</strong><span>Correções de contraste WCAG AA e escala tipográfica documentada.</span></div></li>
+            <li><span class="tag is-active">v0.3</span><div><strong>Tablet e desktop</strong><span>Novas versões das telas e novos componentes: big numbers, barra de progresso e paginação.</span></div></li>
+          </ol>
+        </section>
+
+        <section class="case-section" id="prototipos">
+          <span class="label">Protótipo</span>
+          <h2>Navegue pela versão final</h2>
+          <p>Já com os ajustes do teste de usabilidade.</p>
+          <div class="cta-row">
+            <a href="https://www.figma.com/proto/JL3xmMOMysh1kmor4REHDn/Controle-de-Invent%C3%A1rio?node-id=708-7604&amp;viewport=530%2C1002%2C0.28&amp;t=Dryt99HwYHZW8739-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=708%3A7604&amp;page-id=131%3A445" class="btn btn-primary" target="_blank" rel="noopener">Abrir protótipo <span class="ms" aria-hidden="true">open_in_new</span></a>
+          </div>
+        </section>
+      </article>
+    </div>
+
+    <section class="next-case"><div>
+        <span class="label">Próximo case</span>
+        <p style="margin: 0 auto;"><a href="consciencia.html">ConsciêncIA <span class="ms" aria-hidden="true">arrow_forward</span></a></p>
+      </div>
+    </section>
+  
+        <footer class="site-footer">
+          <span>© <span id="year"></span> Maira Cavalheiro</span>
+          <span><a href="../" style="text-decoration:none">Voltar ao início</a></span>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
